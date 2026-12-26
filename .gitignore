@@ -1,0 +1,24 @@
+# Local build intermediates (the release folder dist/ is tracked)
+bin/
+obj/
+receiver/build/
+sender/TvShow.Sender/bin/
+sender/TvShow.Sender/obj/
+
+# Private signing material and raw personal evidence are not published
+receiver/signing/*.jks
+docs/evidence/*.png
+docs/evidence/tv-tcast-install.log
+
+# Local toolchains and temporary probes
+.tools/
+_probe/
+.vs/
+
+# IDE / OS files
+*.user
+*.suo
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

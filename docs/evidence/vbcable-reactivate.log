@@ -1,0 +1,8 @@
+[start] 周六 2026/12/26 13:05:24.97 
+ROOT\MEDIA\0000                                             : Removed
+1 device(s) were removed.
+[remove_mtt_exit] 0 
+[audio_srv_exit] 0 
+ROOT\MEDIA\0001                                             : Requires reboot
+The 1 device(s) are ready to be restarted. To restart the devices, reboot the system.
+[restart_cable_exit] 1 

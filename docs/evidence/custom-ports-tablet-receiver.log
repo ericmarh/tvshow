@@ -1,0 +1,13 @@
+12-26 13:11:51.009 I/TVShow.Session(26285): Session configured: pc=DESKTOP-DEMO · 外置显示器 codec=hevc 1920x1080@60 bitrate=40000000 audio=true scaled=false encoder=hevc_amf
+12-26 13:11:51.015 I/TVShow.Main(26285): Streaming UI active: 1920x1080@60 hevc
+12-26 13:11:52.013 I/TVShow.Session(26285): Stats: 0.0 FPS · 5.0 Mbps · 丢帧 0 · 音频未开启 · 延迟 —
+12-26 13:11:53.014 I/TVShow.Session(26285): Stats: 42.9 FPS · 4.4 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:54.016 I/TVShow.Session(26285): Stats: 60.9 FPS · 3.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:55.017 I/TVShow.Session(26285): Stats: 59.9 FPS · 4.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:56.019 I/TVShow.Session(26285): Stats: 59.9 FPS · 14.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:57.022 I/TVShow.Session(26285): Stats: 59.9 FPS · 7.4 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:58.024 I/TVShow.Session(26285): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:11:59.026 I/TVShow.Session(26285): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:12:00.028 I/TVShow.Session(26285): Stats: 58.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:12:01.030 I/TVShow.Session(26285): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms
+12-26 13:12:02.032 I/TVShow.Session(26285): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 92 ms

@@ -1,0 +1,17 @@
+12-26 09:43:52.937 I/TVShow.Session(12542): Session configured: pc=DESKTOP-DEMO codec=h264 1920x1080@60 bitrate=40000000 audio=true scaled=true encoder=h264_amf
+12-26 09:43:53.344 I/TVShow.Video(12542): Decoder configured: video/avc 1920x1080@60 codec=OMX.MS.AVC.Decoder
+12-26 09:43:53.946 I/TVShow.Session(12542): Stats: 0.0 FPS · 4.2 Mbps · 丢帧 0 · 音频未开启 · 延迟 —
+12-26 09:43:54.219 I/TVShow.Video(12542): Live join at keyframe ptsMs=952
+12-26 09:43:54.232 I/TVShow.Audio(12542): Audio clock source: AudioTimestamp; rawHead=0 presentedFrame=0 deltaMs=0
+12-26 09:43:54.948 I/TVShow.Session(12542): Stats: 31.9 FPS · 3.7 Mbps · 丢帧 0 · 音频已开启 · 延迟 246 ms
+12-26 09:43:55.950 I/TVShow.Session(12542): Stats: 59.9 FPS · 3.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 247 ms
+12-26 09:43:56.953 I/TVShow.Session(12542): Stats: 60.9 FPS · 3.5 Mbps · 丢帧 0 · 音频已开启 · 延迟 247 ms
+12-26 09:43:57.957 I/TVShow.Session(12542): Stats: 57.8 FPS · 10.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 247 ms
+12-26 09:43:58.962 I/TVShow.Session(12542): Stats: 61.6 FPS · 14.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms
+12-26 09:43:59.964 I/TVShow.Session(12542): Stats: 59.9 FPS · 9.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 247 ms
+12-26 09:44:00.965 I/TVShow.Session(12542): Stats: 59.9 FPS · 19.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 247 ms
+12-26 09:44:01.973 I/TVShow.Session(12542): Stats: 58.7 FPS · 8.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms
+12-26 09:44:02.976 I/TVShow.Session(12542): Stats: 61.8 FPS · 9.4 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms
+12-26 09:44:03.978 I/TVShow.Session(12542): Stats: 58.8 FPS · 9.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms
+12-26 09:44:04.980 I/TVShow.Session(12542): Stats: 60.9 FPS · 7.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms
+12-26 09:44:05.981 I/TVShow.Session(12542): Stats: 59.9 FPS · 8.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 248 ms

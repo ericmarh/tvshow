@@ -1,0 +1,53 @@
+09:31:44.346 in move {"type":"input","action":"move","dx":36,"dy":0}
+09:31:44.348 move from 1462,605 by 36,0
+09:31:56.518 in move {"type":"input","action":"move","dx":36,"dy":0}
+09:31:56.518 move from 216,162 by 36,0
+09:31:57.716 in move {"type":"input","action":"move","dx":36,"dy":0}
+09:31:57.717 move from 1940,594 by 36,0
+09:31:58.927 in move {"type":"input","action":"move","dx":0,"dy":36}
+09:31:58.928 move from 1981,532 by 0,36
+09:32:00.541 in click {"type":"input","action":"click","button":"left"}
+09:32:02.376 in vk {"type":"input","action":"vk","vk":65,"mods":0}
+09:32:03.549 in vk {"type":"input","action":"vk","vk":66,"mods":0}
+09:32:04.714 in vk {"type":"input","action":"vk","vk":67,"mods":0}
+09:32:05.836 in vk {"type":"input","action":"vk","vk":49,"mods":0}
+09:32:07.002 in vk {"type":"input","action":"vk","vk":50,"mods":0}
+09:32:08.175 in vk {"type":"input","action":"vk","vk":32,"mods":0}
+09:32:09.348 in vk {"type":"input","action":"vk","vk":68,"mods":0}
+09:32:10.928 in click {"type":"input","action":"click","button":"right"}
+09:32:35.290 in vk {"type":"input","action":"vk","vk":65,"mods":0}
+09:32:36.445 in vk {"type":"input","action":"vk","vk":66,"mods":0}
+09:32:37.607 in vk {"type":"input","action":"vk","vk":67,"mods":0}
+09:32:38.753 in vk {"type":"input","action":"vk","vk":49,"mods":0}
+09:32:39.905 in vk {"type":"input","action":"vk","vk":50,"mods":0}
+09:32:41.038 in vk {"type":"input","action":"vk","vk":32,"mods":0}
+09:32:42.203 in vk {"type":"input","action":"vk","vk":68,"mods":0}
+09:32:43.897 in click {"type":"input","action":"click","button":"left"}
+09:32:45.655 in move {"type":"input","action":"move","dx":36,"dy":0}
+09:32:45.657 move from 638,323 by 36,0
+09:32:47.170 in click {"type":"input","action":"click","button":"right"}
+09:33:07.567 in click {"type":"input","action":"click","button":"left"}
+09:35:07.673 in move_abs {"type":"input","action":"move_abs","x":0.50781,"y":0.83333}
+09:35:07.675 in move_abs {"type":"input","action":"move_abs","x":0.50781,"y":0.83333}
+09:35:07.676 in click {"type":"input","action":"click","button":"left"}
+09:35:08.258 in move_abs {"type":"input","action":"move_abs","x":0.31250,"y":0.41667}
+09:35:08.275 in move_abs {"type":"input","action":"move_abs","x":0.31484,"y":0.41917}
+09:35:08.297 in button {"type":"input","action":"button","button":"left","down":true}
+09:35:08.308 in move_abs {"type":"input","action":"move_abs","x":0.31992,"y":0.42458}
+09:35:08.309 in move_abs {"type":"input","action":"move_abs","x":0.32344,"y":0.42833}
+09:35:08.329 in move_abs {"type":"input","action":"move_abs","x":0.32813,"y":0.43333}
+09:35:08.343 in move_abs {"type":"input","action":"move_abs","x":0.33307,"y":0.43861}
+09:35:08.360 in move_abs {"type":"input","action":"move_abs","x":0.33724,"y":0.44306}
+09:35:08.375 in move_abs {"type":"input","action":"move_abs","x":0.34219,"y":0.44833}
+09:35:08.392 in move_abs {"type":"input","action":"move_abs","x":0.34596,"y":0.45236}
+09:35:08.413 in move_abs {"type":"input","action":"move_abs","x":0.35052,"y":0.45722}
+09:35:08.427 in move_abs {"type":"input","action":"move_abs","x":0.35521,"y":0.46222}
+09:35:08.445 in move_abs {"type":"input","action":"move_abs","x":0.35938,"y":0.46667}
+09:35:08.459 in move_abs {"type":"input","action":"move_abs","x":0.36380,"y":0.47139}
+09:35:08.478 in move_abs {"type":"input","action":"move_abs","x":0.36797,"y":0.47583}
+09:35:08.492 in move_abs {"type":"input","action":"move_abs","x":0.37214,"y":0.48028}
+09:35:08.510 in move_abs {"type":"input","action":"move_abs","x":0.37656,"y":0.48500}
+09:35:08.526 in move_abs {"type":"input","action":"move_abs","x":0.38143,"y":0.49019}
+09:35:08.546 in move_abs {"type":"input","action":"move_abs","x":0.38529,"y":0.49431}
+09:35:08.559 in move_abs {"type":"input","action":"move_abs","x":0.38984,"y":0.49917}
+09:35:08.560 in button {"type":"input","action":"button","button":"left","down":false}

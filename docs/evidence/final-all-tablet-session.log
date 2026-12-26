@@ -1,0 +1,47 @@
+12-26 10:17:53.190 I/TVShow.Session(18519): Session configured: pc=DESKTOP-DEMO · 外置显示器 codec=hevc 1920x1080@60 bitrate=40000000 audio=true scaled=false encoder=hevc_amf
+12-26 10:17:53.582 I/TVShow.Video(18519): Decoder configured: video/hevc 1920x1080@60 codec=OMX.qcom.video.decoder.hevc
+12-26 10:17:54.193 I/TVShow.Session(18519): Stats: 0.0 FPS · 4.8 Mbps · 丢帧 0 · 音频未开启 · 延迟 —
+12-26 10:17:54.417 I/TVShow.Video(18519): Live join at keyframe ptsMs=950
+12-26 10:17:54.451 I/TVShow.Audio(18519): Audio playback started: latencyEstimateMs=20 bufferBytes=30752 firstUnit=46
+12-26 10:17:55.195 I/TVShow.Session(18519): Stats: 34.9 FPS · 4.5 Mbps · 丢帧 0 · 音频已开启 · 延迟 231 ms
+12-26 10:17:56.198 I/TVShow.Session(18519): Stats: 59.9 FPS · 3.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:17:57.200 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:17:58.202 I/TVShow.Session(18519): Stats: 59.9 FPS · 13.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:17:59.204 I/TVShow.Session(18519): Stats: 59.9 FPS · 7.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:00.206 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:01.208 I/TVShow.Session(18519): Stats: 59.8 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:02.211 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:03.212 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:04.215 I/TVShow.Session(18519): Stats: 58.8 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:05.217 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:06.220 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:07.222 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:08.227 I/TVShow.Session(18519): Stats: 59.7 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:09.228 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:10.232 I/TVShow.Session(18519): Stats: 58.8 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:11.234 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:12.236 I/TVShow.Session(18519): Stats: 59.9 FPS · 7.7 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:13.238 I/TVShow.Session(18519): Stats: 59.9 FPS · 7.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:14.240 I/TVShow.Session(18519): Stats: 59.8 FPS · 4.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:15.243 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:16.245 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:17.248 I/TVShow.Session(18519): Stats: 59.8 FPS · 4.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:18.249 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:19.252 I/TVShow.Session(18519): Stats: 59.8 FPS · 6.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:20.254 I/TVShow.Session(18519): Stats: 59.9 FPS · 7.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:21.256 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:22.258 I/TVShow.Session(18519): Stats: 57.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:23.260 I/TVShow.Session(18519): Stats: 61.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:24.262 I/TVShow.Session(18519): Stats: 57.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:25.264 I/TVShow.Session(18519): Stats: 61.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:26.268 I/TVShow.Session(18519): Stats: 59.8 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:27.270 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:28.272 I/TVShow.Session(18519): Stats: 57.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:29.273 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:30.276 I/TVShow.Session(18519): Stats: 60.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms
+12-26 10:18:31.278 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:32.281 I/TVShow.Session(18519): Stats: 59.8 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:33.282 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:34.285 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:35.287 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 235 ms
+12-26 10:18:36.289 I/TVShow.Session(18519): Stats: 59.9 FPS · 4.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 234 ms

@@ -1,0 +1,14 @@
+12-26 10:18:52.253 I/TVShow.Session(18520): Session configured: pc=DESKTOP-DEMO codec=h264 1920x1080@60 bitrate=40000000 audio=true scaled=true encoder=h264_amf
+12-26 10:18:52.692 I/TVShow.Video(18520): Decoder configured: video/avc 1920x1080@60 codec=OMX.qcom.video.decoder.avc
+12-26 10:18:53.257 I/TVShow.Session(18520): Stats: 0.0 FPS · 6.3 Mbps · 丢帧 0 · 音频未开启 · 延迟 —
+12-26 10:18:53.486 I/TVShow.Video(18520): Live join at keyframe ptsMs=925
+12-26 10:18:53.520 I/TVShow.Audio(18520): Audio playback started: latencyEstimateMs=20 bufferBytes=30752 firstUnit=45
+12-26 10:18:54.259 I/TVShow.Session(18520): Stats: 32.9 FPS · 4.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 257 ms
+12-26 10:18:55.261 I/TVShow.Session(18520): Stats: 58.8 FPS · 4.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 264 ms
+12-26 10:18:56.264 I/TVShow.Session(18520): Stats: 60.9 FPS · 4.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 261 ms
+12-26 10:18:57.266 I/TVShow.Session(18520): Stats: 58.9 FPS · 15.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 263 ms
+12-26 10:18:58.268 I/TVShow.Session(18520): Stats: 58.9 FPS · 11.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 264 ms
+12-26 10:18:59.270 I/TVShow.Session(18520): Stats: 60.8 FPS · 9.2 Mbps · 丢帧 0 · 音频已开启 · 延迟 262 ms
+12-26 10:19:00.272 I/TVShow.Session(18520): Stats: 60.9 FPS · 9.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 262 ms
+12-26 10:19:01.275 I/TVShow.Session(18520): Stats: 59.8 FPS · 9.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 262 ms
+12-26 10:19:02.277 I/TVShow.Session(18520): Stats: 60.9 FPS · 9.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 262 ms

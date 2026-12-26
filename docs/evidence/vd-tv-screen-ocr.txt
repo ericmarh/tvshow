@@ -1,0 +1,8 @@
+ENGINE=zh-Hans-CN
+TVShow External Display Probe
+TVSH OW EXTERNAL MONITOR
+1920 x 1080
+TEST 12345
+Q 炳 0 0
+IO 习 1
+2025 / 12 / 25

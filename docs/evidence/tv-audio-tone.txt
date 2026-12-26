@@ -1,0 +1,6 @@
+12-26 09:15:18.378 I/TVShow.Video( 7139): Render #8760 ptsMs=146865 videoFirst=true latencyMs=36
+12-26 09:15:19.197 I/TVShow.Audio( 7139): PCM level rms=0.1155 over 1.00s (level non-silent)
+12-26 09:15:20.202 I/TVShow.Audio( 7139): PCM level rms=0.1273 over 1.00s (level non-silent)
+12-26 09:15:20.378 I/TVShow.Video( 7139): Render #8880 ptsMs=148865 videoFirst=true latencyMs=36
+12-26 09:15:21.200 I/TVShow.Audio( 7139): PCM level rms=0.1273 over 1.00s (level non-silent)
+12-26 09:15:22.208 I/TVShow.Audio( 7139): PCM level rms=0.1273 over 1.00s (level non-silent)

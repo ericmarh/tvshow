@@ -1,0 +1,78 @@
+2026-12-26 [10:05:25.462] TVShow Sender 1.0.0 · 本机 DESKTOP-DEMO · 192.168.1.100
+2026-12-26 [10:05:25.471] 显卡：AMD Radeon RX 6750 GRE 12GB / OrayIddDriver Device / Parsec Virtual Display Adapter
+2026-12-26 [10:05:25.472] 编码器：AMD AMF 硬件编码（H.264 / HEVC）
+2026-12-26 [10:05:25.474] FFmpeg：D:\APP\AI\apk\tvshow\dist\TVShow-Sender\ffmpeg.exe ✓
+2026-12-26 [10:05:25.478] 接收端 APK：D:\APP\AI\apk\tvshow\dist\TVShow-Sender\tvshow-receiver.apk ✓
+2026-12-26 [10:05:25.481] 电视端安装地址：https://192.168.1.100:47890/tvshow-receiver.apk
+2026-12-26 [10:05:25.507] 共享服务已启动 · TLS 控制 TCP 47800 / TLS 媒体 TCP 47801 / AES-GCM 发现 UDP 47801 / TLS HTTPS APK 47890
+2026-12-26 [10:05:25.516] 电视端安装地址：https://192.168.1.100:47890/
+2026-12-26 [10:05:25.525] 共享已开启，等待电视端连接。
+2026-12-26 [10:05:36.347] 电视端 FF 75S585C Pro 正在连接（3840×2160@60 HEVC，独立编码会话）
+2026-12-26 [10:05:36.351] 正在连接 FF 75S585C Pro · 3840×2160@60 HEVC
+2026-12-26 [10:05:36.466] 系统声音：扬声器 (USB Audio Device) · 48000 Hz · 2 声道 · 32-bit
+2026-12-26 [10:05:36.469] 系统音频采集：扬声器 (USB Audio Device)，48000 Hz / 2 声道 → 48 kHz 立体声 PCM
+2026-12-26 [10:05:36.472] 数字音频：48 kHz / 16-bit / 立体声 PCM（系统回环采集）
+2026-12-26 [10:05:36.475] 编码器命令：-hide_banner -loglevel warning -nostats -nostdin -filter_complex ddagrab=output_idx=0:framerate=60:draw_mouse=1:output_fmt=bgra,hwdownload,format=bgra,scale=3840:2160:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos:out_color_matrix=bt709:out_range=tv,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=nv12,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited -an -c:v hevc_amf -usage lowlatency -quality speed -rc cbr -b:v 40M -maxrate 40M -bufsize 40M -g 60 -bf 0 -filler_data 0 -async_depth 1 -aud 1 -forced_idr 1 -force_key_frames expr:gte(t,n_forced*1) -pix_fmt nv12 -profile:v main -level 5.1 -profile_tier high -f hevc pipe:1
+2026-12-26 [10:05:36.479] 投屏会话开始：FF 75S585C Pro → 3840×2160@60 HEVC 40 Mbps · hevc_amf
+2026-12-26 [10:05:36.482] 开始投屏到 FF 75S585C Pro · 3840×2160@60 HEVC
+2026-12-26 [10:05:37.645] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:38.646] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:39.638] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:40.644] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:41.636] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:42.641] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:05:43.190] 投屏错误：电视端已断开连接
+2026-12-26 [10:05:43.281] 会话统计：视频 394 帧 / 音频 327 单元 / 发送 9.9 MiB
+2026-12-26 [10:05:43.285] 设备 FF 75S585C Pro 已结束：电视端已断开连接
+2026-12-26 [10:06:23.555] 电视端 Xiaomi Pad 5 正在连接（3840×2160@60 HEVC，独立编码会话）
+2026-12-26 [10:06:23.559] 正在连接 Xiaomi Pad 5 · 3840×2160@60 HEVC
+2026-12-26 [10:06:23.646] 系统声音：扬声器 (USB Audio Device) · 48000 Hz · 2 声道 · 32-bit
+2026-12-26 [10:06:23.650] 系统音频采集：扬声器 (USB Audio Device)，48000 Hz / 2 声道 → 48 kHz 立体声 PCM
+2026-12-26 [10:06:23.653] 数字音频：48 kHz / 16-bit / 立体声 PCM（系统回环采集）
+2026-12-26 [10:06:23.656] 编码器命令：-hide_banner -loglevel warning -nostats -nostdin -filter_complex ddagrab=output_idx=0:framerate=60:draw_mouse=1:output_fmt=bgra,hwdownload,format=bgra,scale=3840:2160:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos:out_color_matrix=bt709:out_range=tv,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=nv12,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited -an -c:v hevc_amf -usage lowlatency -quality speed -rc cbr -b:v 40M -maxrate 40M -bufsize 40M -g 60 -bf 0 -filler_data 0 -async_depth 1 -aud 1 -forced_idr 1 -force_key_frames expr:gte(t,n_forced*1) -pix_fmt nv12 -profile:v main -level 5.1 -profile_tier high -f hevc pipe:1
+2026-12-26 [10:06:23.659] 投屏会话开始：Xiaomi Pad 5 → 3840×2160@60 HEVC 40 Mbps · hevc_amf
+2026-12-26 [10:06:23.662] 开始投屏到 Xiaomi Pad 5 · 3840×2160@60 HEVC
+2026-12-26 [10:06:24.816] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:25.824] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:26.817] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:27.823] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:28.831] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:29.838] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:30.816] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:06:31.122] 投屏错误：电视端已断开连接
+2026-12-26 [10:06:31.210] 会话统计：视频 439 帧 / 音频 364 单元 / 发送 11.3 MiB
+2026-12-26 [10:06:31.213] 设备 Xiaomi Pad 5 已结束：电视端已断开连接
+2026-12-26 [10:10:23.943] 电视端 Xiaomi Pad 5 正在连接（3840×2160@60 HEVC，独立编码会话）
+2026-12-26 [10:10:23.948] 正在连接 Xiaomi Pad 5 · 3840×2160@60 HEVC
+2026-12-26 [10:10:24.047] 系统声音：扬声器 (USB Audio Device) · 48000 Hz · 2 声道 · 32-bit
+2026-12-26 [10:10:24.051] 系统音频采集：扬声器 (USB Audio Device)，48000 Hz / 2 声道 → 48 kHz 立体声 PCM
+2026-12-26 [10:10:24.056] 数字音频：48 kHz / 16-bit / 立体声 PCM（系统回环采集）
+2026-12-26 [10:10:24.060] 编码器命令：-hide_banner -loglevel warning -nostats -nostdin -filter_complex ddagrab=output_idx=0:framerate=60:draw_mouse=1:output_fmt=bgra,hwdownload,format=bgra,scale=3840:2160:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos:out_color_matrix=bt709:out_range=tv,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=nv12,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited -an -c:v hevc_amf -usage lowlatency -quality speed -rc cbr -b:v 40M -maxrate 40M -bufsize 40M -g 60 -bf 0 -filler_data 0 -async_depth 1 -aud 1 -forced_idr 1 -force_key_frames expr:gte(t,n_forced*1) -pix_fmt nv12 -profile:v main -level 5.1 -profile_tier high -f hevc pipe:1
+2026-12-26 [10:10:24.065] 投屏会话开始：Xiaomi Pad 5 → 3840×2160@60 HEVC 40 Mbps · hevc_amf
+2026-12-26 [10:10:24.069] 开始投屏到 Xiaomi Pad 5 · 3840×2160@60 HEVC
+2026-12-26 [10:10:25.219] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:26.228] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:27.224] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:28.221] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:29.232] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:30.228] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:10:30.477] 投屏错误：电视端已断开连接
+2026-12-26 [10:10:30.513] 会话统计：视频 0 帧 / 音频 312 单元 / 发送 1.2 MiB
+2026-12-26 [10:10:30.516] 设备 Xiaomi Pad 5 已结束：电视端已断开连接
+2026-12-26 [10:12:12.207] 电视端 FF 75S585C Pro 正在连接（3840×2160@60 HEVC，独立编码会话）
+2026-12-26 [10:12:12.210] 正在连接 FF 75S585C Pro · 3840×2160@60 HEVC
+2026-12-26 [10:12:12.314] 系统声音：扬声器 (USB Audio Device) · 48000 Hz · 2 声道 · 32-bit
+2026-12-26 [10:12:12.317] 系统音频采集：扬声器 (USB Audio Device)，48000 Hz / 2 声道 → 48 kHz 立体声 PCM
+2026-12-26 [10:12:12.320] 数字音频：48 kHz / 16-bit / 立体声 PCM（系统回环采集）
+2026-12-26 [10:12:12.324] 编码器命令：-hide_banner -loglevel warning -nostats -nostdin -filter_complex ddagrab=output_idx=0:framerate=60:draw_mouse=1:output_fmt=bgra,hwdownload,format=bgra,scale=3840:2160:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos:out_color_matrix=bt709:out_range=tv,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=nv12,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited -an -c:v hevc_amf -usage lowlatency -quality speed -rc cbr -b:v 40M -maxrate 40M -bufsize 40M -g 60 -bf 0 -filler_data 0 -async_depth 1 -aud 1 -forced_idr 1 -force_key_frames expr:gte(t,n_forced*1) -pix_fmt nv12 -profile:v main -level 5.1 -profile_tier high -f hevc pipe:1
+2026-12-26 [10:12:12.327] 投屏会话开始：FF 75S585C Pro → 3840×2160@60 HEVC 40 Mbps · hevc_amf
+2026-12-26 [10:12:12.329] 开始投屏到 FF 75S585C Pro · 3840×2160@60 HEVC
+2026-12-26 [10:12:13.486] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:14.483] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:15.483] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:16.495] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:17.494] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:18.490] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:12:18.666] 投屏错误：电视端已断开连接
+2026-12-26 [10:12:18.744] 会话统计：视频 0 帧 / 音频 308 单元 / 发送 1.1 MiB
+2026-12-26 [10:12:18.747] 设备 FF 75S585C Pro 已结束：电视端已断开连接

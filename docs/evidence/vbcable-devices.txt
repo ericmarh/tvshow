@@ -1,0 +1,6 @@
+--- PnP media ---
+OK | VB-Audio Virtual Cable | ROOT\MEDIA\0001
+--- Audio endpoints ---
+OK | 扬声器 (VB-Audio Virtual Cable)
+OK | CABLE Output (VB-Audio Virtual Cable)
+OK | CABLE In 16 Ch (VB-Audio Virtual Cable)

@@ -1,0 +1,27 @@
+2026-12-26 [10:18:50.557] TVShow Sender 1.0.0 · 本机 DESKTOP-DEMO · 192.168.1.100
+2026-12-26 [10:18:50.566] 显卡：AMD Radeon RX 6750 GRE 12GB / OrayIddDriver Device / Parsec Virtual Display Adapter
+2026-12-26 [10:18:50.567] 编码器：AMD AMF 硬件编码（H.264 / HEVC）
+2026-12-26 [10:18:50.570] FFmpeg：D:\APP\AI\apk\tvshow\dist\TVShow-Sender\ffmpeg.exe ✓
+2026-12-26 [10:18:50.573] 接收端 APK：D:\APP\AI\apk\tvshow\dist\TVShow-Sender\tvshow-receiver.apk ✓
+2026-12-26 [10:18:50.576] 电视端安装地址：https://192.168.1.100:47890/tvshow-receiver.apk
+2026-12-26 [10:18:50.607] 共享服务已启动 · TLS 控制 TCP 47800 / TLS 媒体 TCP 47801 / AES-GCM 发现 UDP 47801 / TLS HTTPS APK 47890
+2026-12-26 [10:18:50.611] 电视端安装地址：https://192.168.1.100:47890/
+2026-12-26 [10:18:50.623] 共享已开启，等待电视端连接。
+2026-12-26 [10:18:54.896] 电视端 Xiaomi Pad 5 正在连接（1920×1080@60 H.264，独立编码会话）
+2026-12-26 [10:18:54.900] 正在连接 Xiaomi Pad 5 · 1920×1080@60 H.264
+2026-12-26 [10:18:55.013] 系统声音：扬声器 (USB Audio Device) · 48000 Hz · 2 声道 · 32-bit
+2026-12-26 [10:18:55.016] 系统音频采集：扬声器 (USB Audio Device)，48000 Hz / 2 声道 → 48 kHz 立体声 PCM
+2026-12-26 [10:18:55.020] 数字音频：48 kHz / 16-bit / 立体声 PCM（系统回环采集）
+2026-12-26 [10:18:55.024] 编码器命令：-hide_banner -loglevel warning -nostats -nostdin -filter_complex ddagrab=output_idx=0:framerate=60:draw_mouse=1:output_fmt=bgra,hwdownload,format=bgra,scale=1920:1080:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos:out_color_matrix=bt709:out_range=tv,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:black,setsar=1,format=nv12,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=limited -an -c:v h264_amf -usage lowlatency -quality speed -rc cbr -b:v 40M -maxrate 40M -bufsize 40M -g 60 -bf 0 -filler_data 0 -async_depth 1 -aud 1 -forced_idr 1 -force_key_frames expr:gte(t,n_forced*1) -pix_fmt nv12 -profile:v high -level 4.2 -f h264 pipe:1
+2026-12-26 [10:18:55.027] 投屏会话开始：Xiaomi Pad 5 → 1920×1080@60 H.264 40 Mbps · h264_amf
+2026-12-26 [10:18:55.030] 开始投屏到 Xiaomi Pad 5 · 1920×1080@60 H.264
+2026-12-26 [10:18:56.176] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:18:57.182] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:18:58.177] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:18:59.187] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:00.177] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:01.187] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:02.176] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:03.180] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:04.174] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）
+2026-12-26 [10:19:05.184] [audio] 回环输入 RMS=0.0000 · 源环形缓冲剩余 0 帧（静音）

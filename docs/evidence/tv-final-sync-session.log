@@ -1,0 +1,38 @@
+12-26 09:42:55.726 I/TVShow.Main(12259): TVShow receiver starting on FF 75S585C Pro
+12-26 09:42:56.426 I/TVShow.Session(12259): Session configured: pc=DESKTOP-DEMO codec=hevc 3840x2160@60 bitrate=40000000 audio=true scaled=true encoder=hevc_amf
+12-26 09:42:57.026 I/TVShow.Video(12259): Decoder configured: video/hevc 3840x2160@60 codec=OMX.MS.HEVC.Decoder
+12-26 09:42:57.432 I/TVShow.Session(12259): Stats: 0.0 FPS · 6.7 Mbps · 丢帧 0 · 音频未开启 · 延迟 —
+12-26 09:42:57.800 I/TVShow.Video(12259): Live join at keyframe ptsMs=879
+12-26 09:42:57.805 I/TVShow.Audio(12259): Audio playback started: latencyEstimateMs=20 bufferBytes=34640 firstUnit=42
+12-26 09:42:57.812 I/TVShow.Audio(12259): Audio clock source: AudioTimestamp; rawHead=864 presentedFrame=0 deltaMs=-18
+12-26 09:42:57.821 I/TVShow.Video(12259): Render #0 ptsMs=879 leadMs=30 latencyMs=93 ageAtOutputMs=21.0
+12-26 09:42:57.883 I/TVShow.Video(12259): Render #1 ptsMs=896 leadMs=2 latencyMs=96 ageAtOutputMs=82.2
+12-26 09:42:57.896 I/TVShow.Video(12259): Render #2 ptsMs=910 leadMs=3 latencyMs=98 ageAtOutputMs=88.0
+12-26 09:42:58.434 I/TVShow.Session(12259): Stats: 33.9 FPS · 7.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:42:59.439 I/TVShow.Session(12259): Stats: 60.7 FPS · 6.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:42:59.874 I/TVShow.Video(12259): Render #120 ptsMs=2877 leadMs=0 latencyMs=111 ageAtOutputMs=76.2
+12-26 09:43:00.440 I/TVShow.Session(12259): Stats: 59.9 FPS · 8.2 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:01.443 I/TVShow.Session(12259): Stats: 59.9 FPS · 22.4 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:01.922 I/TVShow.Video(12259): Render #240 ptsMs=4901 leadMs=0 latencyMs=115 ageAtOutputMs=39.8
+12-26 09:43:02.445 I/TVShow.Session(12259): Stats: 59.8 FPS · 19.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:03.446 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:03.891 I/TVShow.Video(12259): Render #360 ptsMs=6876 leadMs=0 latencyMs=114 ageAtOutputMs=36.3
+12-26 09:43:04.448 I/TVShow.Session(12259): Stats: 59.9 FPS · 11.2 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:05.449 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:05.894 I/TVShow.Video(12259): Render #480 ptsMs=8881 leadMs=0 latencyMs=114 ageAtOutputMs=33.6
+12-26 09:43:06.451 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:07.452 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:07.895 I/TVShow.Video(12259): Render #600 ptsMs=10881 leadMs=0 latencyMs=114 ageAtOutputMs=37.6
+12-26 09:43:08.453 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:09.455 I/TVShow.Session(12259): Stats: 60.9 FPS · 11.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:09.893 I/TVShow.Video(12259): Render #720 ptsMs=12880 leadMs=0 latencyMs=114 ageAtOutputMs=36.0
+12-26 09:43:10.456 I/TVShow.Session(12259): Stats: 58.9 FPS · 11.7 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:11.458 I/TVShow.Session(12259): Stats: 60.9 FPS · 12.5 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:11.894 I/TVShow.Video(12259): Render #840 ptsMs=14881 leadMs=0 latencyMs=114 ageAtOutputMs=36.6
+12-26 09:43:12.460 I/TVShow.Session(12259): Stats: 59.9 FPS · 10.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 111 ms
+12-26 09:43:13.462 I/TVShow.Session(12259): Stats: 58.9 FPS · 11.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:13.917 I/TVShow.Video(12259): Render #960 ptsMs=16883 leadMs=0 latencyMs=118 ageAtOutputMs=35.8
+12-26 09:43:14.466 I/TVShow.Session(12259): Stats: 43.8 FPS · 11.2 Mbps · 丢帧 0 · 音频已开启 · 延迟 352 ms
+12-26 09:43:15.506 I/TVShow.Session(12259): Stats: 75.9 FPS · 10.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms
+12-26 09:43:15.892 I/TVShow.Video(12259): Render #1080 ptsMs=18877 leadMs=0 latencyMs=114 ageAtOutputMs=33.4
+12-26 09:43:16.507 I/TVShow.Session(12259): Stats: 58.9 FPS · 11.2 Mbps · 丢帧 0 · 音频已开启 · 延迟 110 ms

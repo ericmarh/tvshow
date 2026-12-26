@@ -1,0 +1,30 @@
+12-26 13:07:00.667 I/TVShow.Session(26283): Stats: 58.9 FPS · 21.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 258 ms
+12-26 13:07:00.779 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:01.669 I/TVShow.Session(26283): Stats: 60.9 FPS · 16.3 Mbps · 丢帧 0 · 音频已开启 · 延迟 257 ms
+12-26 13:07:01.774 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:02.671 I/TVShow.Session(26283): Stats: 59.9 FPS · 16.1 Mbps · 丢帧 0 · 音频已开启 · 延迟 257 ms
+12-26 13:07:02.779 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:03.673 I/TVShow.Session(26283): Stats: 60.9 FPS · 16.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 255 ms
+12-26 13:07:03.772 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:04.674 I/TVShow.Session(26283): Stats: 60.9 FPS · 15.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:04.768 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:05.676 I/TVShow.Session(26283): Stats: 57.9 FPS · 15.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:05.779 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:06.678 I/TVShow.Session(26283): Stats: 61.9 FPS · 15.9 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:06.771 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:07.680 I/TVShow.Session(26283): Stats: 59.9 FPS · 15.7 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:07.770 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:08.681 I/TVShow.Session(26283): Stats: 58.9 FPS · 16.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:08.780 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:09.685 I/TVShow.Session(26283): Stats: 60.8 FPS · 15.6 Mbps · 丢帧 0 · 音频已开启 · 延迟 255 ms
+12-26 13:07:09.773 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:10.688 I/TVShow.Session(26283): Stats: 59.8 FPS · 16.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:10.775 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:11.689 I/TVShow.Session(26283): Stats: 59.9 FPS · 16.7 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:11.771 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:12.691 I/TVShow.Session(26283): Stats: 59.9 FPS · 16.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 255 ms
+12-26 13:07:12.767 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:13.694 I/TVShow.Session(26283): Stats: 58.9 FPS · 16.8 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:13.776 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)
+12-26 13:07:14.696 I/TVShow.Session(26283): Stats: 61.9 FPS · 16.0 Mbps · 丢帧 0 · 音频已开启 · 延迟 256 ms
+12-26 13:07:14.770 I/TVShow.Audio(26283): PCM level rms=0.1768 over 1.00s (level non-silent)

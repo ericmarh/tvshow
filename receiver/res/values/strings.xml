@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVShow 接收端</string>
+    <string name="brand">TVShow</string>
+    <string name="brand_tag">局域网 4K60 投屏</string>
+    <string name="hero_title">把电脑屏幕投到这台电视</string>
+    <string name="hero_subtitle">在电脑端启动 TVShow 发射端，它会自动出现在下方。</string>
+    <string name="scanning">正在搜索同一局域网内的电脑…</string>
+    <string name="manual_ip">手动输入 IP</string>
+    <string name="rescan">重新搜索</string>
+    <string name="check_update">检查更新</string>
+    <string name="same_lan_hint">同一局域网 · 遥控器方向键选择，确认键连接</string>
+    <string name="cancel">取消</string>
+    <string name="connecting">正在连接…</string>
+    <string name="connecting_sub">建立低延迟视频与数字音频通道…</string>
+    <string name="hud_exit_chip">TVShow · 按返回键退出</string>
+    <string name="hud_exit_chip_control">TVShow · 长按返回退出</string>
+    <string name="hud_hint">按遥控器确认键或轻触屏幕显示 / 隐藏状态</string>
+    <string name="hud_hint_control">方向键移鼠标 · OK 左键 · 返回 右键 · 短按菜单/INFO显示状态 · 长按/双击菜单或INFO切换输入：电脑/安卓 · 长按返回退出</string>
+    <string name="hud_hint_control_touch">方向键移鼠标 · OK 左键 · 返回 右键 · 短按菜单/INFO显示状态 · 长按/双击菜单或INFO切换输入：电脑/安卓 · 右上角按钮（显示 5 秒）</string>
+    <string name="touch_mode_pc">输入：电脑 ⇄</string>
+    <string name="touch_mode_android">输入：安卓 ⇄</string>
+    <string name="manual_dialog_title">连接电脑</string>
+    <string name="manual_dialog_hint">电脑 IP，例如 192.168.1.100</string>
+    <string name="connect">连接</string>
+    <string name="no_computer">没有发现电脑？请确认：\n· 电脑端 TVShow 已启动并正在共享\n· 平板与电脑连接同一个 Wi-Fi / 路由器\n· Windows 防火墙允许 TVShow 通信（或手动输入电脑 IP）</string>
+</resources>

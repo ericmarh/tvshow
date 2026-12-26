@@ -1,0 +1,6 @@
+ENGINE=zh-Hans-CN
+DESKTOP-DEMO · 3840 × 2160@60 · H EVC
+58 ． 9 FPS ， 1 1 ． 6 Mbps 丢 帧 0 音 频 已 开 启 ， 延 迟 1 10 ms
+· 本 机 缩 放
+0
+GitHub 0 op 1 Simple 〈 0 bc ， ×

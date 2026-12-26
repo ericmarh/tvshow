@@ -1,0 +1,1 @@
+loopback: samples=1182720 rms=0.5313 nonSilent=True playbackState=Stopped
